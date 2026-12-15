@@ -14,7 +14,7 @@
 
 ## GitHub入门与展示
 
-[fucktodo/introduction-to-github](https://github.com/fucktodo/introduction-to-github) · [AboutToy/github-cheat-sheet](https://github.com/AboutToy/github-cheat-sheet) · [AboutToy/awesome-github-profile-readme](https://github.com/AboutToy/awesome-github-profile-readme) · [star-history](https://github.com/AboutGitPersonal/star-history) · [github-profile-summary-cards](https://github.com/AboutGitPersonal/github-profile-summary-cards)
+[fucktodo/introduction-to-github](https://github.com/fucktodo/introduction-to-github) · [github-cheat-sheet](https://github.com/AboutGitPersonal/github-cheat-sheet) · [AboutToy/awesome-github-profile-readme](https://github.com/AboutToy/awesome-github-profile-readme) · [star-history](https://github.com/AboutGitPersonal/star-history) · [github-profile-summary-cards](https://github.com/AboutGitPersonal/github-profile-summary-cards)
 
 ## 相关方向
 
